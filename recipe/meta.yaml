@@ -3,7 +3,7 @@
 
 package:
   name: r-ggside
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 46199c1e2f0e5e50de40d7e83bb3c64528e55d3d5f556fca0c83ecbc5a8a2777
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
